@@ -1,0 +1,25 @@
+meta {
+  name: Create ExerciseContentLink
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{baseUrl}}/exercise-content-links
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test ExerciseContentLink",
+    "description": "Test description",
+    "active": true
+  }
+}

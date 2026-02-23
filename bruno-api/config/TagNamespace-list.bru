@@ -1,0 +1,14 @@
+meta {
+  name: List TagNamespace
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/tag-namespaces
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,23 @@
+meta {
+  name: Update ContentTag
+  type: http
+  seq: 24
+}
+
+put {
+  url: {{baseUrl}}/content-tags/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated ContentTag",
+    "description": "Updated description"
+  }
+}

@@ -1,0 +1,23 @@
+meta {
+  name: Update Language
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{baseUrl}}/legacy-languages/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated Language",
+    "description": "Updated description"
+  }
+}

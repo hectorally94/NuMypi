@@ -1,0 +1,14 @@
+meta {
+  name: List EducationGrade
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/education-grades
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

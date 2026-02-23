@@ -1,0 +1,14 @@
+meta {
+  name: RitualContentLink by Entity
+  type: http
+  seq: 37
+}
+
+get {
+  url: {{baseUrl}}/ritual-content-links/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

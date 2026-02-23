@@ -1,0 +1,14 @@
+meta {
+  name: List OrganisationUser
+  type: http
+  seq: 31
+}
+
+get {
+  url: {{baseUrl}}/organisation-users
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

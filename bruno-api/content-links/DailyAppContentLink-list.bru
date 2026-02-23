@@ -1,0 +1,14 @@
+meta {
+  name: List DailyAppContentLink
+  type: http
+  seq: 41
+}
+
+get {
+  url: {{baseUrl}}/daily-application-content-links
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

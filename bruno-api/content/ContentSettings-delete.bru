@@ -1,0 +1,14 @@
+meta {
+  name: Delete ContentSettings
+  type: http
+  seq: 40
+}
+
+delete {
+  url: {{baseUrl}}/content-settings/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

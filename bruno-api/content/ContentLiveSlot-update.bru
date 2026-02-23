@@ -1,0 +1,23 @@
+meta {
+  name: Update ContentLiveSlot
+  type: http
+  seq: 54
+}
+
+put {
+  url: {{baseUrl}}/content-live-slots/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated ContentLiveSlot",
+    "description": "Updated description"
+  }
+}

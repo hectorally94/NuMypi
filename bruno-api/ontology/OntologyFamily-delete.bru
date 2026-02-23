@@ -1,0 +1,14 @@
+meta {
+  name: Delete OntologyFamily
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/ontology-families/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

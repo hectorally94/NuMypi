@@ -1,0 +1,14 @@
+meta {
+  name: Ritual by Entity
+  type: http
+  seq: 22
+}
+
+get {
+  url: {{baseUrl}}/rituals/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

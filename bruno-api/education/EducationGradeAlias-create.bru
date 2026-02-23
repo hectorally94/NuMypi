@@ -1,0 +1,25 @@
+meta {
+  name: Create EducationGradeAlias
+  type: http
+  seq: 13
+}
+
+post {
+  url: {{baseUrl}}/education-grade-aliases
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test EducationGradeAlias",
+    "description": "Test description",
+    "active": true
+  }
+}

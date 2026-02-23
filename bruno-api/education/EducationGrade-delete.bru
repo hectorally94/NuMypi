@@ -1,0 +1,14 @@
+meta {
+  name: Delete EducationGrade
+  type: http
+  seq: 10
+}
+
+delete {
+  url: {{baseUrl}}/education-grades/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

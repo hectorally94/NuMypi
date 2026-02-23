@@ -1,0 +1,14 @@
+meta {
+  name: ContentIssueResolution by Entity
+  type: http
+  seq: 57
+}
+
+get {
+  url: {{baseUrl}}/content-issue-resolutions/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

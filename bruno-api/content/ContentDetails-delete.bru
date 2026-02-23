@@ -1,0 +1,14 @@
+meta {
+  name: Delete ContentDetails
+  type: http
+  seq: 35
+}
+
+delete {
+  url: {{baseUrl}}/content-details/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

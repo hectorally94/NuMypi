@@ -1,0 +1,14 @@
+meta {
+  name: Delete ResourceThemeWithOrg
+  type: http
+  seq: 60
+}
+
+delete {
+  url: {{baseUrl}}/resource-theme-with-org/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,23 @@
+meta {
+  name: Update Resource
+  type: http
+  seq: 64
+}
+
+put {
+  url: {{baseUrl}}/resources/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated Resource",
+    "description": "Updated description"
+  }
+}

@@ -1,0 +1,14 @@
+meta {
+  name: List SpiritContentLink
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/spirit-content-links
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

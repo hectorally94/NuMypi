@@ -1,0 +1,14 @@
+meta {
+  name: List LexiconEntry
+  type: http
+  seq: 16
+}
+
+get {
+  url: {{baseUrl}}/lexicon-entries
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

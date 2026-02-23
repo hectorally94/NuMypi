@@ -1,0 +1,14 @@
+meta {
+  name: Delete SolutionContentLink
+  type: http
+  seq: 55
+}
+
+delete {
+  url: {{baseUrl}}/solution-content-links/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

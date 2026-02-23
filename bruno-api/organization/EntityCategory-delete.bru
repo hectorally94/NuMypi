@@ -1,0 +1,14 @@
+meta {
+  name: Delete EntityCategory
+  type: http
+  seq: 20
+}
+
+delete {
+  url: {{baseUrl}}/entity-categories/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

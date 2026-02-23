@@ -1,0 +1,14 @@
+meta {
+  name: Delete FormStatusType
+  type: http
+  seq: 35
+}
+
+delete {
+  url: {{baseUrl}}/form-status-types/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

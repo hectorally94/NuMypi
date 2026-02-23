@@ -1,0 +1,23 @@
+meta {
+  name: Update ExerciseContentLink
+  type: http
+  seq: 9
+}
+
+put {
+  url: {{baseUrl}}/exercise-content-links/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated ExerciseContentLink",
+    "description": "Updated description"
+  }
+}

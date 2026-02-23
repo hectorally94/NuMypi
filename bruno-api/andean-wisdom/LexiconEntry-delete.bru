@@ -1,0 +1,14 @@
+meta {
+  name: Delete LexiconEntry
+  type: http
+  seq: 20
+}
+
+delete {
+  url: {{baseUrl}}/lexicon-entries/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

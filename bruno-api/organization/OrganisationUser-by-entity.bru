@@ -1,0 +1,14 @@
+meta {
+  name: OrganisationUser by Entity
+  type: http
+  seq: 32
+}
+
+get {
+  url: {{baseUrl}}/organisation-users/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

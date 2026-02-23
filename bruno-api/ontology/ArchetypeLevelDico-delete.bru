@@ -1,0 +1,14 @@
+meta {
+  name: Delete ArchetypeLevelDico
+  type: http
+  seq: 25
+}
+
+delete {
+  url: {{baseUrl}}/archetype-level-dicos/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

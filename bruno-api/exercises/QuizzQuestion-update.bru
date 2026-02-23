@@ -1,0 +1,23 @@
+meta {
+  name: Update QuizzQuestion
+  type: http
+  seq: 24
+}
+
+put {
+  url: {{baseUrl}}/quizz-questions/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated QuizzQuestion",
+    "description": "Updated description"
+  }
+}

@@ -1,0 +1,14 @@
+meta {
+  name: List Exercise
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/exercises
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,14 @@
+meta {
+  name: Delete TagType
+  type: http
+  seq: 10
+}
+
+delete {
+  url: {{baseUrl}}/tag-types/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

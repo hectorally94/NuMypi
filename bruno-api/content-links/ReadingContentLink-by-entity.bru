@@ -1,0 +1,14 @@
+meta {
+  name: ReadingContentLink by Entity
+  type: http
+  seq: 47
+}
+
+get {
+  url: {{baseUrl}}/reading-content-links/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

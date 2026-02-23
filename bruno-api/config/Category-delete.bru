@@ -1,0 +1,14 @@
+meta {
+  name: Delete Category
+  type: http
+  seq: 20
+}
+
+delete {
+  url: {{baseUrl}}/categories/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

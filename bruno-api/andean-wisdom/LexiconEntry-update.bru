@@ -1,0 +1,23 @@
+meta {
+  name: Update LexiconEntry
+  type: http
+  seq: 19
+}
+
+put {
+  url: {{baseUrl}}/lexicon-entries/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated LexiconEntry",
+    "description": "Updated description"
+  }
+}

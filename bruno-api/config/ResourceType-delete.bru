@@ -1,0 +1,14 @@
+meta {
+  name: Delete ResourceType
+  type: http
+  seq: 25
+}
+
+delete {
+  url: {{baseUrl}}/resource-types/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

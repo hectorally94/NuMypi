@@ -1,0 +1,14 @@
+meta {
+  name: Delete OrganisationUser
+  type: http
+  seq: 35
+}
+
+delete {
+  url: {{baseUrl}}/organisation-users/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

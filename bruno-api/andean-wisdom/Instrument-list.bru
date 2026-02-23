@@ -1,0 +1,14 @@
+meta {
+  name: List Instrument
+  type: http
+  seq: 26
+}
+
+get {
+  url: {{baseUrl}}/instruments
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

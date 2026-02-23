@@ -1,0 +1,14 @@
+meta {
+  name: ContentTag by Entity
+  type: http
+  seq: 22
+}
+
+get {
+  url: {{baseUrl}}/content-tags/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

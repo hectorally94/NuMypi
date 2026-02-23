@@ -1,0 +1,14 @@
+meta {
+  name: ResourceGroupWithOrg by Entity
+  type: http
+  seq: 52
+}
+
+get {
+  url: {{baseUrl}}/resource-group-with-org/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

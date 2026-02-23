@@ -1,0 +1,14 @@
+meta {
+  name: List TemporalTag
+  type: http
+  seq: 46
+}
+
+get {
+  url: {{baseUrl}}/temporal-tags
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

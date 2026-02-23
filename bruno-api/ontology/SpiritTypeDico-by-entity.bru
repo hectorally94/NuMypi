@@ -1,0 +1,14 @@
+meta {
+  name: SpiritTypeDico by Entity
+  type: http
+  seq: 32
+}
+
+get {
+  url: {{baseUrl}}/spirit-type-dicos/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

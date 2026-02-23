@@ -1,0 +1,14 @@
+meta {
+  name: EducationPath by Entity
+  type: http
+  seq: 17
+}
+
+get {
+  url: {{baseUrl}}/education-paths/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

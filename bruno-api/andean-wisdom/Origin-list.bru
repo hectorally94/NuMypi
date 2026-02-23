@@ -1,0 +1,14 @@
+meta {
+  name: List Origin
+  type: http
+  seq: 31
+}
+
+get {
+  url: {{baseUrl}}/origins
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

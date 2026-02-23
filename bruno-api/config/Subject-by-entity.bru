@@ -1,0 +1,14 @@
+meta {
+  name: Subject by Entity
+  type: http
+  seq: 47
+}
+
+get {
+  url: {{baseUrl}}/subjects/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

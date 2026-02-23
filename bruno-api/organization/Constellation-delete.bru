@@ -1,0 +1,14 @@
+meta {
+  name: Delete Constellation
+  type: http
+  seq: 10
+}
+
+delete {
+  url: {{baseUrl}}/constellations/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

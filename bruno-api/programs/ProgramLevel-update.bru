@@ -1,0 +1,23 @@
+meta {
+  name: Update ProgramLevel
+  type: http
+  seq: 9
+}
+
+put {
+  url: {{baseUrl}}/program-levels/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated ProgramLevel",
+    "description": "Updated description"
+  }
+}

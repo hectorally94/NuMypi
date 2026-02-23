@@ -1,0 +1,14 @@
+meta {
+  name: Delete Archetype
+  type: http
+  seq: 15
+}
+
+delete {
+  url: {{baseUrl}}/archetypes/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

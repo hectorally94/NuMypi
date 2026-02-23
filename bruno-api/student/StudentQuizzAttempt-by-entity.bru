@@ -1,0 +1,14 @@
+meta {
+  name: StudentQuizzAttempt by Entity
+  type: http
+  seq: 12
+}
+
+get {
+  url: {{baseUrl}}/student-quizz-attempts/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,23 @@
+meta {
+  name: Update Constellation
+  type: http
+  seq: 9
+}
+
+put {
+  url: {{baseUrl}}/constellations/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated Constellation",
+    "description": "Updated description"
+  }
+}

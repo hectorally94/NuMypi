@@ -1,0 +1,14 @@
+meta {
+  name: List ArchetypeContentLink
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/archetype-content-links
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

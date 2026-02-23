@@ -1,0 +1,14 @@
+meta {
+  name: Cycle by Entity
+  type: http
+  seq: 22
+}
+
+get {
+  url: {{baseUrl}}/cycles/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

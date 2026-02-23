@@ -1,0 +1,14 @@
+meta {
+  name: List Ritual
+  type: http
+  seq: 21
+}
+
+get {
+  url: {{baseUrl}}/rituals
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

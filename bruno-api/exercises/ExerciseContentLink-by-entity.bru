@@ -1,0 +1,14 @@
+meta {
+  name: ExerciseContentLink by Entity
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/exercise-content-links/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

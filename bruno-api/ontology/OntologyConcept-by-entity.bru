@@ -1,0 +1,14 @@
+meta {
+  name: OntologyConcept by Entity
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/ontology-concepts/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

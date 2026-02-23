@@ -1,0 +1,14 @@
+meta {
+  name: Delete LexiconContentLink
+  type: http
+  seq: 20
+}
+
+delete {
+  url: {{baseUrl}}/lexicon-content-links/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

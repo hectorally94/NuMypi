@@ -1,0 +1,14 @@
+meta {
+  name: Delete InstrumentContentLink
+  type: http
+  seq: 25
+}
+
+delete {
+  url: {{baseUrl}}/instrument-content-links/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

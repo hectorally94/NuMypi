@@ -1,0 +1,14 @@
+meta {
+  name: List ResourceThemeWithOrg
+  type: http
+  seq: 56
+}
+
+get {
+  url: {{baseUrl}}/resource-theme-with-org
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

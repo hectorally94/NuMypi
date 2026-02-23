@@ -1,0 +1,14 @@
+meta {
+  name: Delete ProgramLevel
+  type: http
+  seq: 10
+}
+
+delete {
+  url: {{baseUrl}}/program-levels/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

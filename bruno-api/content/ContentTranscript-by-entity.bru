@@ -1,0 +1,14 @@
+meta {
+  name: ContentTranscript by Entity
+  type: http
+  seq: 42
+}
+
+get {
+  url: {{baseUrl}}/content-transcripts/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

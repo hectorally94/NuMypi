@@ -1,0 +1,14 @@
+meta {
+  name: ContentType by Entity
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/content-types/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

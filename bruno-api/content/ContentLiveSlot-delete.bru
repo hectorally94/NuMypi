@@ -1,0 +1,14 @@
+meta {
+  name: Delete ContentLiveSlot
+  type: http
+  seq: 55
+}
+
+delete {
+  url: {{baseUrl}}/content-live-slots/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

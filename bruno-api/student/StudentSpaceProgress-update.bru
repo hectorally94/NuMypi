@@ -1,0 +1,23 @@
+meta {
+  name: Update StudentSpaceProgress
+  type: http
+  seq: 24
+}
+
+put {
+  url: {{baseUrl}}/student-space-progress/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated StudentSpaceProgress",
+    "description": "Updated description"
+  }
+}

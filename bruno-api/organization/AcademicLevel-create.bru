@@ -1,0 +1,25 @@
+meta {
+  name: Create AcademicLevel
+  type: http
+  seq: 43
+}
+
+post {
+  url: {{baseUrl}}/academic-levels
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test AcademicLevel",
+    "description": "Test description",
+    "active": true
+  }
+}

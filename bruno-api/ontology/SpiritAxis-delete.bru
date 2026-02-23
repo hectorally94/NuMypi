@@ -1,0 +1,14 @@
+meta {
+  name: Delete SpiritAxis
+  type: http
+  seq: 30
+}
+
+delete {
+  url: {{baseUrl}}/spirit-axes/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

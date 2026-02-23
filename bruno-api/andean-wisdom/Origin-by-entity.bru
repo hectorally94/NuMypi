@@ -1,0 +1,14 @@
+meta {
+  name: Origin by Entity
+  type: http
+  seq: 32
+}
+
+get {
+  url: {{baseUrl}}/origins/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

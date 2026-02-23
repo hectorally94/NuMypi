@@ -1,0 +1,23 @@
+meta {
+  name: Update Origin
+  type: http
+  seq: 34
+}
+
+put {
+  url: {{baseUrl}}/origins/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated Origin",
+    "description": "Updated description"
+  }
+}

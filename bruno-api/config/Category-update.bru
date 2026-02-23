@@ -1,0 +1,23 @@
+meta {
+  name: Update Category
+  type: http
+  seq: 19
+}
+
+put {
+  url: {{baseUrl}}/categories/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated Category",
+    "description": "Updated description"
+  }
+}

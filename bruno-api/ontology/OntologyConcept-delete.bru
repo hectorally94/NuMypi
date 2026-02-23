@@ -1,0 +1,14 @@
+meta {
+  name: Delete OntologyConcept
+  type: http
+  seq: 10
+}
+
+delete {
+  url: {{baseUrl}}/ontology-concepts/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

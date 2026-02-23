@@ -1,0 +1,14 @@
+meta {
+  name: List StudentModuleProgress
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/student-module-progress
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

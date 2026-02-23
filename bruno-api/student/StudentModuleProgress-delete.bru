@@ -1,0 +1,14 @@
+meta {
+  name: Delete StudentModuleProgress
+  type: http
+  seq: 10
+}
+
+delete {
+  url: {{baseUrl}}/student-module-progress/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

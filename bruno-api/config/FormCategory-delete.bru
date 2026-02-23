@@ -1,0 +1,14 @@
+meta {
+  name: Delete FormCategory
+  type: http
+  seq: 40
+}
+
+delete {
+  url: {{baseUrl}}/form-categories/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

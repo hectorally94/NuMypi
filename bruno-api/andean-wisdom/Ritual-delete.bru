@@ -1,0 +1,14 @@
+meta {
+  name: Delete Ritual
+  type: http
+  seq: 25
+}
+
+delete {
+  url: {{baseUrl}}/rituals/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

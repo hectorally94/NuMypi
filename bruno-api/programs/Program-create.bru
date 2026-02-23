@@ -1,0 +1,25 @@
+meta {
+  name: Create Program
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/programs
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test Program",
+    "description": "Test description",
+    "active": true
+  }
+}

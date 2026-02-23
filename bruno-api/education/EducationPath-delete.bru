@@ -1,0 +1,14 @@
+meta {
+  name: Delete EducationPath
+  type: http
+  seq: 20
+}
+
+delete {
+  url: {{baseUrl}}/education-paths/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

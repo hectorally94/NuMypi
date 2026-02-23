@@ -1,0 +1,14 @@
+meta {
+  name: QuizzContentLink by Entity
+  type: http
+  seq: 27
+}
+
+get {
+  url: {{baseUrl}}/quizz-content-links/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

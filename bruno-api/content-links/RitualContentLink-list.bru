@@ -1,0 +1,14 @@
+meta {
+  name: List RitualContentLink
+  type: http
+  seq: 36
+}
+
+get {
+  url: {{baseUrl}}/ritual-content-links
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

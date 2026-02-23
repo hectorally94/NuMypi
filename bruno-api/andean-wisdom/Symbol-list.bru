@@ -1,0 +1,14 @@
+meta {
+  name: List Symbol
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/symbols
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

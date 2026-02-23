@@ -1,0 +1,14 @@
+meta {
+  name: List ModuleGlobal
+  type: http
+  seq: 26
+}
+
+get {
+  url: {{baseUrl}}/module-globals
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

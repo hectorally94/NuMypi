@@ -1,0 +1,14 @@
+meta {
+  name: Region by Entity
+  type: http
+  seq: 37
+}
+
+get {
+  url: {{baseUrl}}/regions/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

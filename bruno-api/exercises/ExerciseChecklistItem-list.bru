@@ -1,0 +1,14 @@
+meta {
+  name: List ExerciseChecklistItem
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/exercise-checklist-items
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

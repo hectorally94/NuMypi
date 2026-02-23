@@ -1,0 +1,14 @@
+meta {
+  name: Delete ArchetypeContentLink
+  type: http
+  seq: 15
+}
+
+delete {
+  url: {{baseUrl}}/archetype-content-links/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

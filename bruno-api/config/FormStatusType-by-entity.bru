@@ -1,0 +1,14 @@
+meta {
+  name: FormStatusType by Entity
+  type: http
+  seq: 32
+}
+
+get {
+  url: {{baseUrl}}/form-status-types/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

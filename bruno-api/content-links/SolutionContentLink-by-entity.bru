@@ -1,0 +1,14 @@
+meta {
+  name: SolutionContentLink by Entity
+  type: http
+  seq: 52
+}
+
+get {
+  url: {{baseUrl}}/solution-content-links/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

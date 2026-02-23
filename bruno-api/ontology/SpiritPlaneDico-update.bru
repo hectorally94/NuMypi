@@ -1,0 +1,23 @@
+meta {
+  name: Update SpiritPlaneDico
+  type: http
+  seq: 39
+}
+
+put {
+  url: {{baseUrl}}/spirit-plane-dicos/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated SpiritPlaneDico",
+    "description": "Updated description"
+  }
+}

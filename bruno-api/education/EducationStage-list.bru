@@ -1,0 +1,14 @@
+meta {
+  name: List EducationStage
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/education-stages
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

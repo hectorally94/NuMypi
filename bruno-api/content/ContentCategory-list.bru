@@ -1,0 +1,14 @@
+meta {
+  name: List ContentCategory
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/content-categories
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

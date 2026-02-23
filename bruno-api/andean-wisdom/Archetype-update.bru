@@ -1,0 +1,23 @@
+meta {
+  name: Update Archetype
+  type: http
+  seq: 14
+}
+
+put {
+  url: {{baseUrl}}/archetypes/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated Archetype",
+    "description": "Updated description"
+  }
+}

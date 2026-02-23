@@ -1,0 +1,14 @@
+meta {
+  name: Delete ContentIssueResolution
+  type: http
+  seq: 60
+}
+
+delete {
+  url: {{baseUrl}}/content-issue-resolutions/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

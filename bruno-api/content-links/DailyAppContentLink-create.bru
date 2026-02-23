@@ -1,0 +1,25 @@
+meta {
+  name: Create DailyAppContentLink
+  type: http
+  seq: 43
+}
+
+post {
+  url: {{baseUrl}}/daily-application-content-links
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test DailyAppContentLink",
+    "description": "Test description",
+    "active": true
+  }
+}

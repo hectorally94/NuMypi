@@ -1,0 +1,14 @@
+meta {
+  name: Delete ContentEventRef
+  type: http
+  seq: 50
+}
+
+delete {
+  url: {{baseUrl}}/content-event-refs/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

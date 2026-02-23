@@ -1,0 +1,14 @@
+meta {
+  name: Delete Region
+  type: http
+  seq: 40
+}
+
+delete {
+  url: {{baseUrl}}/regions/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

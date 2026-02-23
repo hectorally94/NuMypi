@@ -1,0 +1,14 @@
+meta {
+  name: Delete Solution
+  type: http
+  seq: 55
+}
+
+delete {
+  url: {{baseUrl}}/solutions/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

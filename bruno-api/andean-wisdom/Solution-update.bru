@@ -1,0 +1,23 @@
+meta {
+  name: Update Solution
+  type: http
+  seq: 54
+}
+
+put {
+  url: {{baseUrl}}/solutions/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated Solution",
+    "description": "Updated description"
+  }
+}

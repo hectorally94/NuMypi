@@ -1,0 +1,14 @@
+meta {
+  name: ContentEventRef by Entity
+  type: http
+  seq: 47
+}
+
+get {
+  url: {{baseUrl}}/content-event-refs/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

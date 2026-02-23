@@ -1,0 +1,25 @@
+meta {
+  name: Login (Google OAuth)
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/auth/google/en
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "idToken": "your_google_id_token",
+    "platform": "flutter_web"
+  }
+}
+
+script:post-response {
+  if (res.status === 200) {
+    bru.setVar("token", res.body.token);
+    bru.setVar("entityId", res.body.organisationId);
+  }
+}

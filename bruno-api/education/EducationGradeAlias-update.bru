@@ -1,0 +1,23 @@
+meta {
+  name: Update EducationGradeAlias
+  type: http
+  seq: 14
+}
+
+put {
+  url: {{baseUrl}}/education-grade-aliases/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated EducationGradeAlias",
+    "description": "Updated description"
+  }
+}

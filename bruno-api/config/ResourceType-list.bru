@@ -1,0 +1,14 @@
+meta {
+  name: List ResourceType
+  type: http
+  seq: 21
+}
+
+get {
+  url: {{baseUrl}}/resource-types
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

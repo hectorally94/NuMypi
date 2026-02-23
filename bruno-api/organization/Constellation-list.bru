@@ -1,0 +1,14 @@
+meta {
+  name: List Constellation
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/constellations
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

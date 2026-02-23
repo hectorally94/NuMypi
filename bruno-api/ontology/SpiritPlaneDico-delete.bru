@@ -1,0 +1,14 @@
+meta {
+  name: Delete SpiritPlaneDico
+  type: http
+  seq: 40
+}
+
+delete {
+  url: {{baseUrl}}/spirit-plane-dicos/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

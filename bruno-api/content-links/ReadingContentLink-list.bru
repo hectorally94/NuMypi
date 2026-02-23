@@ -1,0 +1,14 @@
+meta {
+  name: List ReadingContentLink
+  type: http
+  seq: 46
+}
+
+get {
+  url: {{baseUrl}}/reading-content-links
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

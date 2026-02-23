@@ -1,0 +1,14 @@
+meta {
+  name: Delete Container
+  type: http
+  seq: 10
+}
+
+delete {
+  url: {{baseUrl}}/containers/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

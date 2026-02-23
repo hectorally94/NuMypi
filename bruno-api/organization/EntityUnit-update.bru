@@ -1,0 +1,23 @@
+meta {
+  name: Update EntityUnit
+  type: http
+  seq: 29
+}
+
+put {
+  url: {{baseUrl}}/entity-units/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated EntityUnit",
+    "description": "Updated description"
+  }
+}

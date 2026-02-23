@@ -1,0 +1,14 @@
+meta {
+  name: Delete SpiritContentLink
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/spirit-content-links/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

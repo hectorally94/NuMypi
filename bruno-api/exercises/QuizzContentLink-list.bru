@@ -1,0 +1,14 @@
+meta {
+  name: List QuizzContentLink
+  type: http
+  seq: 26
+}
+
+get {
+  url: {{baseUrl}}/quizz-content-links
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

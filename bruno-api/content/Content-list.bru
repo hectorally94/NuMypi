@@ -1,0 +1,14 @@
+meta {
+  name: List Content
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/contents
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

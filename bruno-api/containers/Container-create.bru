@@ -1,0 +1,25 @@
+meta {
+  name: Create Container
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{baseUrl}}/containers
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test Container",
+    "description": "Test description",
+    "active": true
+  }
+}

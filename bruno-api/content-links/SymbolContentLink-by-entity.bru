@@ -1,0 +1,14 @@
+meta {
+  name: SymbolContentLink by Entity
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/symbol-content-links/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,14 @@
+meta {
+  name: InstrumentContentLink by Entity
+  type: http
+  seq: 22
+}
+
+get {
+  url: {{baseUrl}}/instrument-content-links/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

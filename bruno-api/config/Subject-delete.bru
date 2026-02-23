@@ -1,0 +1,14 @@
+meta {
+  name: Delete Subject
+  type: http
+  seq: 50
+}
+
+delete {
+  url: {{baseUrl}}/subjects/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

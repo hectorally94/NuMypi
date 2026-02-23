@@ -1,0 +1,14 @@
+meta {
+  name: StudentModuleProgress by Entity
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/student-module-progress/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

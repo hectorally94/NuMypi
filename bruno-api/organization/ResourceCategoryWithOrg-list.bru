@@ -1,0 +1,14 @@
+meta {
+  name: List ResourceCategoryWithOrg
+  type: http
+  seq: 46
+}
+
+get {
+  url: {{baseUrl}}/resource-category-with-org
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,14 @@
+meta {
+  name: Delete QuizzAnswer
+  type: http
+  seq: 35
+}
+
+delete {
+  url: {{baseUrl}}/quizz-answers/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

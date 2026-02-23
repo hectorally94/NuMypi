@@ -1,0 +1,25 @@
+meta {
+  name: Create Cycle
+  type: http
+  seq: 23
+}
+
+post {
+  url: {{baseUrl}}/cycles
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test Cycle",
+    "description": "Test description",
+    "active": true
+  }
+}

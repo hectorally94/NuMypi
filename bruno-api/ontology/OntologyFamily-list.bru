@@ -1,0 +1,14 @@
+meta {
+  name: List OntologyFamily
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/ontology-families
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

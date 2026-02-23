@@ -1,0 +1,14 @@
+meta {
+  name: Delete Symbol
+  type: http
+  seq: 10
+}
+
+delete {
+  url: {{baseUrl}}/symbols/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

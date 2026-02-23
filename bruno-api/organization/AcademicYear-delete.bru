@@ -1,0 +1,14 @@
+meta {
+  name: Delete AcademicYear
+  type: http
+  seq: 40
+}
+
+delete {
+  url: {{baseUrl}}/academic-years/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,14 @@
+meta {
+  name: Delete Tag
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/tags/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

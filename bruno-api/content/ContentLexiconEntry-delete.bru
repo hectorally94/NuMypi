@@ -1,0 +1,14 @@
+meta {
+  name: Delete ContentLexiconEntry
+  type: http
+  seq: 70
+}
+
+delete {
+  url: {{baseUrl}}/content-lexicon-entries/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

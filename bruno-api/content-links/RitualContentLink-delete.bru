@@ -1,0 +1,14 @@
+meta {
+  name: Delete RitualContentLink
+  type: http
+  seq: 40
+}
+
+delete {
+  url: {{baseUrl}}/ritual-content-links/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,14 @@
+meta {
+  name: Delete Module
+  type: http
+  seq: 20
+}
+
+delete {
+  url: {{baseUrl}}/modules/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

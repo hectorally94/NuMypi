@@ -1,0 +1,14 @@
+meta {
+  name: List FormCategory
+  type: http
+  seq: 36
+}
+
+get {
+  url: {{baseUrl}}/form-categories
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

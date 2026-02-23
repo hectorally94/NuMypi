@@ -1,0 +1,14 @@
+meta {
+  name: List Region
+  type: http
+  seq: 36
+}
+
+get {
+  url: {{baseUrl}}/regions
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

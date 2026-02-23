@@ -1,0 +1,14 @@
+meta {
+  name: List Space
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/spaces
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,23 @@
+meta {
+  name: Update ContentSettings
+  type: http
+  seq: 39
+}
+
+put {
+  url: {{baseUrl}}/content-settings/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated ContentSettings",
+    "description": "Updated description"
+  }
+}

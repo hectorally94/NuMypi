@@ -1,0 +1,14 @@
+meta {
+  name: Delete Origin
+  type: http
+  seq: 35
+}
+
+delete {
+  url: {{baseUrl}}/origins/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

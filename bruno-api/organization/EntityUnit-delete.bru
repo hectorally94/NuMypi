@@ -1,0 +1,14 @@
+meta {
+  name: Delete EntityUnit
+  type: http
+  seq: 30
+}
+
+delete {
+  url: {{baseUrl}}/entity-units/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,14 @@
+meta {
+  name: ModuleGlobal by Entity
+  type: http
+  seq: 27
+}
+
+get {
+  url: {{baseUrl}}/module-globals/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

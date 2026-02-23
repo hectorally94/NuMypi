@@ -1,0 +1,25 @@
+meta {
+  name: Create SymbolContentLink
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{baseUrl}}/symbol-content-links
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test SymbolContentLink",
+    "description": "Test description",
+    "active": true
+  }
+}

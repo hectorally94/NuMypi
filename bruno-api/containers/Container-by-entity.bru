@@ -1,0 +1,14 @@
+meta {
+  name: Container by Entity
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/containers/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

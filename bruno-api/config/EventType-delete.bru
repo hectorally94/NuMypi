@@ -1,0 +1,14 @@
+meta {
+  name: Delete EventType
+  type: http
+  seq: 30
+}
+
+delete {
+  url: {{baseUrl}}/calendar-event-types/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

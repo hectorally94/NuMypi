@@ -1,0 +1,14 @@
+meta {
+  name: Delete TemporalTag
+  type: http
+  seq: 50
+}
+
+delete {
+  url: {{baseUrl}}/temporal-tags/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

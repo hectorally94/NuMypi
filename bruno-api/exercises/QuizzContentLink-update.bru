@@ -1,0 +1,23 @@
+meta {
+  name: Update QuizzContentLink
+  type: http
+  seq: 29
+}
+
+put {
+  url: {{baseUrl}}/quizz-content-links/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated QuizzContentLink",
+    "description": "Updated description"
+  }
+}

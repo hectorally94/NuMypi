@@ -1,0 +1,14 @@
+meta {
+  name: List Container
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/containers
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

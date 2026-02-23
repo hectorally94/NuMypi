@@ -1,0 +1,25 @@
+meta {
+  name: Create ContainerInstanceModule
+  type: http
+  seq: 18
+}
+
+post {
+  url: {{baseUrl}}/container-instance-modules
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test ContainerInstanceModule",
+    "description": "Test description",
+    "active": true
+  }
+}

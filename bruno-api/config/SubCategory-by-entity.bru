@@ -1,0 +1,14 @@
+meta {
+  name: SubCategory by Entity
+  type: http
+  seq: 52
+}
+
+get {
+  url: {{baseUrl}}/sub-categories/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

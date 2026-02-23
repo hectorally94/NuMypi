@@ -1,0 +1,14 @@
+meta {
+  name: List ReadingResource
+  type: http
+  seq: 46
+}
+
+get {
+  url: {{baseUrl}}/reading-resources
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

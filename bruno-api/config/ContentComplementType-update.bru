@@ -1,0 +1,23 @@
+meta {
+  name: Update ContentComplementType
+  type: http
+  seq: 44
+}
+
+put {
+  url: {{baseUrl}}/content-complement-types/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated ContentComplementType",
+    "description": "Updated description"
+  }
+}

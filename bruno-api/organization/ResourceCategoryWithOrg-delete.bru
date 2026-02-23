@@ -1,0 +1,14 @@
+meta {
+  name: Delete ResourceCategoryWithOrg
+  type: http
+  seq: 50
+}
+
+delete {
+  url: {{baseUrl}}/resource-category-with-org/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

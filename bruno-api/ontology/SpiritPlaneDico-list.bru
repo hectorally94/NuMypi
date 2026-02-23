@@ -1,0 +1,14 @@
+meta {
+  name: List SpiritPlaneDico
+  type: http
+  seq: 36
+}
+
+get {
+  url: {{baseUrl}}/spirit-plane-dicos
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

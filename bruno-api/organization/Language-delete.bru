@@ -1,0 +1,14 @@
+meta {
+  name: Delete Language
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/legacy-languages/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

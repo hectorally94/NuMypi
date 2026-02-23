@@ -1,0 +1,14 @@
+meta {
+  name: ArchetypeLevelDico by Entity
+  type: http
+  seq: 22
+}
+
+get {
+  url: {{baseUrl}}/archetype-level-dicos/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

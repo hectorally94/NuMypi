@@ -1,0 +1,14 @@
+meta {
+  name: Delete ModuleGlobal
+  type: http
+  seq: 30
+}
+
+delete {
+  url: {{baseUrl}}/module-globals/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

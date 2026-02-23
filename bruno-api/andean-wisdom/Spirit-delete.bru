@@ -1,0 +1,14 @@
+meta {
+  name: Delete Spirit
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/spirits/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

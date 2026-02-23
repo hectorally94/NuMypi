@@ -1,0 +1,14 @@
+meta {
+  name: Delete QuizzContentLink
+  type: http
+  seq: 30
+}
+
+delete {
+  url: {{baseUrl}}/quizz-content-links/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

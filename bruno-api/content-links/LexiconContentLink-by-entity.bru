@@ -1,0 +1,14 @@
+meta {
+  name: LexiconContentLink by Entity
+  type: http
+  seq: 17
+}
+
+get {
+  url: {{baseUrl}}/lexicon-content-links/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

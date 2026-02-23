@@ -1,0 +1,14 @@
+meta {
+  name: Delete StudentExerciseAttempt
+  type: http
+  seq: 20
+}
+
+delete {
+  url: {{baseUrl}}/student-exercise-attempts/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

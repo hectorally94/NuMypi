@@ -1,0 +1,14 @@
+meta {
+  name: Delete Space
+  type: http
+  seq: 15
+}
+
+delete {
+  url: {{baseUrl}}/spaces/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

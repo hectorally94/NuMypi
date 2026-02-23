@@ -1,0 +1,14 @@
+meta {
+  name: List RegionContentLink
+  type: http
+  seq: 31
+}
+
+get {
+  url: {{baseUrl}}/region-content-links
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,14 @@
+meta {
+  name: List Tag
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/tags
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

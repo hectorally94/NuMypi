@@ -1,0 +1,14 @@
+meta {
+  name: ContentPracticeGuide by Entity
+  type: http
+  seq: 62
+}
+
+get {
+  url: {{baseUrl}}/content-practice-guides/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

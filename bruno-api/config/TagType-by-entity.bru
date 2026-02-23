@@ -1,0 +1,14 @@
+meta {
+  name: TagType by Entity
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/tag-types/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

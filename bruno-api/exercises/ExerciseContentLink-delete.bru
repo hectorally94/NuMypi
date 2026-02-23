@@ -1,0 +1,14 @@
+meta {
+  name: Delete ExerciseContentLink
+  type: http
+  seq: 10
+}
+
+delete {
+  url: {{baseUrl}}/exercise-content-links/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

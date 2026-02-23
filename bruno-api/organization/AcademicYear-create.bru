@@ -1,0 +1,25 @@
+meta {
+  name: Create AcademicYear
+  type: http
+  seq: 38
+}
+
+post {
+  url: {{baseUrl}}/academic-years
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test AcademicYear",
+    "description": "Test description",
+    "active": true
+  }
+}

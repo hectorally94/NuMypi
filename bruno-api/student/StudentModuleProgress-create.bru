@@ -1,0 +1,25 @@
+meta {
+  name: Create StudentModuleProgress
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{baseUrl}}/student-module-progress
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test StudentModuleProgress",
+    "description": "Test description",
+    "active": true
+  }
+}

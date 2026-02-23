@@ -1,0 +1,14 @@
+meta {
+  name: List SubCategory
+  type: http
+  seq: 51
+}
+
+get {
+  url: {{baseUrl}}/sub-categories
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

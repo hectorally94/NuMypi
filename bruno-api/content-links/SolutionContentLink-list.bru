@@ -1,0 +1,14 @@
+meta {
+  name: List SolutionContentLink
+  type: http
+  seq: 51
+}
+
+get {
+  url: {{baseUrl}}/solution-content-links
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,25 @@
+meta {
+  name: Create Instrument
+  type: http
+  seq: 28
+}
+
+post {
+  url: {{baseUrl}}/instruments
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test Instrument",
+    "description": "Test description",
+    "active": true
+  }
+}

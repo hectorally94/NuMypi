@@ -1,0 +1,14 @@
+meta {
+  name: List EventType
+  type: http
+  seq: 26
+}
+
+get {
+  url: {{baseUrl}}/calendar-event-types
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

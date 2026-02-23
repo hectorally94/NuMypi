@@ -1,0 +1,23 @@
+meta {
+  name: Update Subject
+  type: http
+  seq: 49
+}
+
+put {
+  url: {{baseUrl}}/subjects/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated Subject",
+    "description": "Updated description"
+  }
+}

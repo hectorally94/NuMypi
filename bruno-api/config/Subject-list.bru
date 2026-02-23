@@ -1,0 +1,14 @@
+meta {
+  name: List Subject
+  type: http
+  seq: 46
+}
+
+get {
+  url: {{baseUrl}}/subjects
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,14 @@
+meta {
+  name: Delete SpiritTypeDico
+  type: http
+  seq: 35
+}
+
+delete {
+  url: {{baseUrl}}/spirit-type-dicos/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

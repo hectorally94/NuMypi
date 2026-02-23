@@ -1,0 +1,14 @@
+meta {
+  name: List QuizzAnswer
+  type: http
+  seq: 31
+}
+
+get {
+  url: {{baseUrl}}/quizz-answers
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

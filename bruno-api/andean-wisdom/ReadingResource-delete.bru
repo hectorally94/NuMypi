@@ -1,0 +1,14 @@
+meta {
+  name: Delete ReadingResource
+  type: http
+  seq: 50
+}
+
+delete {
+  url: {{baseUrl}}/reading-resources/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

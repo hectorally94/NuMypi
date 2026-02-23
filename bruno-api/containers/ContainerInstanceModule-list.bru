@@ -1,0 +1,14 @@
+meta {
+  name: List ContainerInstanceModule
+  type: http
+  seq: 16
+}
+
+get {
+  url: {{baseUrl}}/container-instance-modules
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,14 @@
+meta {
+  name: Delete DailyAppContentLink
+  type: http
+  seq: 45
+}
+
+delete {
+  url: {{baseUrl}}/daily-application-content-links/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

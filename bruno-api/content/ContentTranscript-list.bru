@@ -1,0 +1,14 @@
+meta {
+  name: List ContentTranscript
+  type: http
+  seq: 41
+}
+
+get {
+  url: {{baseUrl}}/content-transcripts
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

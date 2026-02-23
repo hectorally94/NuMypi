@@ -1,0 +1,14 @@
+meta {
+  name: List ContentSettings
+  type: http
+  seq: 36
+}
+
+get {
+  url: {{baseUrl}}/content-settings
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

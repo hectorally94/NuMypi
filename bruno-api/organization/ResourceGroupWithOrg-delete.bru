@@ -1,0 +1,14 @@
+meta {
+  name: Delete ResourceGroupWithOrg
+  type: http
+  seq: 55
+}
+
+delete {
+  url: {{baseUrl}}/resource-group-with-org/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

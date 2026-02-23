@@ -1,0 +1,14 @@
+meta {
+  name: List ResourceGroupWithOrg
+  type: http
+  seq: 51
+}
+
+get {
+  url: {{baseUrl}}/resource-group-with-org
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,14 @@
+meta {
+  name: List EducationGradeAlias
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/education-grade-aliases
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

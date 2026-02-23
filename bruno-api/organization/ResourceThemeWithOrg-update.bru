@@ -1,0 +1,23 @@
+meta {
+  name: Update ResourceThemeWithOrg
+  type: http
+  seq: 59
+}
+
+put {
+  url: {{baseUrl}}/resource-theme-with-org/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated ResourceThemeWithOrg",
+    "description": "Updated description"
+  }
+}

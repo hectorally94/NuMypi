@@ -1,0 +1,23 @@
+meta {
+  name: Update StudentQuizzAttempt
+  type: http
+  seq: 14
+}
+
+put {
+  url: {{baseUrl}}/student-quizz-attempts/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated StudentQuizzAttempt",
+    "description": "Updated description"
+  }
+}

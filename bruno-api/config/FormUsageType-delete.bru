@@ -1,0 +1,14 @@
+meta {
+  name: Delete FormUsageType
+  type: http
+  seq: 60
+}
+
+delete {
+  url: {{baseUrl}}/form-usage-types/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

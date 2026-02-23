@@ -1,0 +1,14 @@
+meta {
+  name: OriginContentLink by Entity
+  type: http
+  seq: 27
+}
+
+get {
+  url: {{baseUrl}}/origin-content-links/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

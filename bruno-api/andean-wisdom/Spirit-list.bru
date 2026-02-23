@@ -1,0 +1,14 @@
+meta {
+  name: List Spirit
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/spirits
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

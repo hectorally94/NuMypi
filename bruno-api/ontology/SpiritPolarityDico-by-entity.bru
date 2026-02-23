@@ -1,0 +1,14 @@
+meta {
+  name: SpiritPolarityDico by Entity
+  type: http
+  seq: 42
+}
+
+get {
+  url: {{baseUrl}}/spirit-polarity-dicos/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

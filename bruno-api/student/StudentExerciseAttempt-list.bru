@@ -1,0 +1,14 @@
+meta {
+  name: List StudentExerciseAttempt
+  type: http
+  seq: 16
+}
+
+get {
+  url: {{baseUrl}}/student-exercise-attempts
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,23 @@
+meta {
+  name: Update ModuleGlobal
+  type: http
+  seq: 29
+}
+
+put {
+  url: {{baseUrl}}/module-globals/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated ModuleGlobal",
+    "description": "Updated description"
+  }
+}

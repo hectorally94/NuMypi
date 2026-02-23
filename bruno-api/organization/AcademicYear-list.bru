@@ -1,0 +1,14 @@
+meta {
+  name: List AcademicYear
+  type: http
+  seq: 36
+}
+
+get {
+  url: {{baseUrl}}/academic-years
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

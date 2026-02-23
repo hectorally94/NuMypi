@@ -1,0 +1,25 @@
+meta {
+  name: Create EducationPath
+  type: http
+  seq: 18
+}
+
+post {
+  url: {{baseUrl}}/education-paths
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test EducationPath",
+    "description": "Test description",
+    "active": true
+  }
+}

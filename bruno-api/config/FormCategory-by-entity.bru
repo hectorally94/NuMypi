@@ -1,0 +1,14 @@
+meta {
+  name: FormCategory by Entity
+  type: http
+  seq: 37
+}
+
+get {
+  url: {{baseUrl}}/form-categories/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

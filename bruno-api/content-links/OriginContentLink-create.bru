@@ -1,0 +1,25 @@
+meta {
+  name: Create OriginContentLink
+  type: http
+  seq: 28
+}
+
+post {
+  url: {{baseUrl}}/origin-content-links
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test OriginContentLink",
+    "description": "Test description",
+    "active": true
+  }
+}

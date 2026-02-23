@@ -1,0 +1,14 @@
+meta {
+  name: List StudentEnrollment
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/student-enrollments
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

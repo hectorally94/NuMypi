@@ -1,0 +1,23 @@
+meta {
+  name: Update FormCategory
+  type: http
+  seq: 39
+}
+
+put {
+  url: {{baseUrl}}/form-categories/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated FormCategory",
+    "description": "Updated description"
+  }
+}

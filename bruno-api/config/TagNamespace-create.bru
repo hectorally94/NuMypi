@@ -1,0 +1,25 @@
+meta {
+  name: Create TagNamespace
+  type: http
+  seq: 13
+}
+
+post {
+  url: {{baseUrl}}/tag-namespaces
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test TagNamespace",
+    "description": "Test description",
+    "active": true
+  }
+}

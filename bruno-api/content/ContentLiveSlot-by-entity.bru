@@ -1,0 +1,14 @@
+meta {
+  name: ContentLiveSlot by Entity
+  type: http
+  seq: 52
+}
+
+get {
+  url: {{baseUrl}}/content-live-slots/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

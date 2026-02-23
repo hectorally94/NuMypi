@@ -1,0 +1,25 @@
+meta {
+  name: Create ModuleGlobal
+  type: http
+  seq: 28
+}
+
+post {
+  url: {{baseUrl}}/module-globals
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test ModuleGlobal",
+    "description": "Test description",
+    "active": true
+  }
+}

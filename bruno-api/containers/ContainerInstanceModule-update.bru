@@ -1,0 +1,23 @@
+meta {
+  name: Update ContainerInstanceModule
+  type: http
+  seq: 19
+}
+
+put {
+  url: {{baseUrl}}/container-instance-modules/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated ContainerInstanceModule",
+    "description": "Updated description"
+  }
+}

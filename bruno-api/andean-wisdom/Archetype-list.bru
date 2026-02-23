@@ -1,0 +1,14 @@
+meta {
+  name: List Archetype
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/archetypes
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

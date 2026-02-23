@@ -1,0 +1,14 @@
+meta {
+  name: QuizzAnswer by Entity
+  type: http
+  seq: 32
+}
+
+get {
+  url: {{baseUrl}}/quizz-answers/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

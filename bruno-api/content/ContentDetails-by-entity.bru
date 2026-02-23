@@ -1,0 +1,14 @@
+meta {
+  name: ContentDetails by Entity
+  type: http
+  seq: 32
+}
+
+get {
+  url: {{baseUrl}}/content-details/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

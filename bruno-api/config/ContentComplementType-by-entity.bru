@@ -1,0 +1,14 @@
+meta {
+  name: ContentComplementType by Entity
+  type: http
+  seq: 42
+}
+
+get {
+  url: {{baseUrl}}/content-complement-types/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,14 @@
+meta {
+  name: Delete TransformationLevelDomain
+  type: http
+  seq: 20
+}
+
+delete {
+  url: {{baseUrl}}/transformation-level-domains/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

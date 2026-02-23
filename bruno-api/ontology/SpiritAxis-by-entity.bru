@@ -1,0 +1,14 @@
+meta {
+  name: SpiritAxis by Entity
+  type: http
+  seq: 27
+}
+
+get {
+  url: {{baseUrl}}/spirit-axes/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

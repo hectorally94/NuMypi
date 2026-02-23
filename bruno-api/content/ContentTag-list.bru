@@ -1,0 +1,14 @@
+meta {
+  name: List ContentTag
+  type: http
+  seq: 21
+}
+
+get {
+  url: {{baseUrl}}/content-tags
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

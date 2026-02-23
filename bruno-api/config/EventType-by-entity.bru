@@ -1,0 +1,14 @@
+meta {
+  name: EventType by Entity
+  type: http
+  seq: 27
+}
+
+get {
+  url: {{baseUrl}}/calendar-event-types/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

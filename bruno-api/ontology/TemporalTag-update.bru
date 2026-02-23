@@ -1,0 +1,23 @@
+meta {
+  name: Update TemporalTag
+  type: http
+  seq: 49
+}
+
+put {
+  url: {{baseUrl}}/temporal-tags/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated TemporalTag",
+    "description": "Updated description"
+  }
+}

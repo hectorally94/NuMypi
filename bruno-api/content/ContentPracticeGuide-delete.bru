@@ -1,0 +1,14 @@
+meta {
+  name: Delete ContentPracticeGuide
+  type: http
+  seq: 65
+}
+
+delete {
+  url: {{baseUrl}}/content-practice-guides/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

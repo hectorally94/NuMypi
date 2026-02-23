@@ -1,0 +1,14 @@
+meta {
+  name: List EducationPath
+  type: http
+  seq: 16
+}
+
+get {
+  url: {{baseUrl}}/education-paths
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

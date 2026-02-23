@@ -1,0 +1,14 @@
+meta {
+  name: Delete Exercise
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/exercises/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

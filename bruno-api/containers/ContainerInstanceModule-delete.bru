@@ -1,0 +1,14 @@
+meta {
+  name: Delete ContainerInstanceModule
+  type: http
+  seq: 20
+}
+
+delete {
+  url: {{baseUrl}}/container-instance-modules/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

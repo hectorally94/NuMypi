@@ -1,0 +1,14 @@
+meta {
+  name: Delete ContentTag
+  type: http
+  seq: 25
+}
+
+delete {
+  url: {{baseUrl}}/content-tags/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

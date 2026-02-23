@@ -1,0 +1,14 @@
+meta {
+  name: Delete DailyApplication
+  type: http
+  seq: 45
+}
+
+delete {
+  url: {{baseUrl}}/daily-applications/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

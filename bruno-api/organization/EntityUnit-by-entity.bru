@@ -1,0 +1,14 @@
+meta {
+  name: EntityUnit by Entity
+  type: http
+  seq: 27
+}
+
+get {
+  url: {{baseUrl}}/entity-units/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

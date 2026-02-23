@@ -1,0 +1,25 @@
+meta {
+  name: Create RitualContentLink
+  type: http
+  seq: 38
+}
+
+post {
+  url: {{baseUrl}}/ritual-content-links
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test RitualContentLink",
+    "description": "Test description",
+    "active": true
+  }
+}

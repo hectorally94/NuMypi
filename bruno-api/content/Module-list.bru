@@ -1,0 +1,14 @@
+meta {
+  name: List Module
+  type: http
+  seq: 16
+}
+
+get {
+  url: {{baseUrl}}/modules
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,14 @@
+meta {
+  name: StudentSpaceProgress by Entity
+  type: http
+  seq: 22
+}
+
+get {
+  url: {{baseUrl}}/student-space-progress/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

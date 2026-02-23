@@ -1,0 +1,23 @@
+meta {
+  name: Update TagNamespace
+  type: http
+  seq: 14
+}
+
+put {
+  url: {{baseUrl}}/tag-namespaces/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated TagNamespace",
+    "description": "Updated description"
+  }
+}

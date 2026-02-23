@@ -1,0 +1,14 @@
+meta {
+  name: AcademicLevel by Entity
+  type: http
+  seq: 42
+}
+
+get {
+  url: {{baseUrl}}/academic-levels/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

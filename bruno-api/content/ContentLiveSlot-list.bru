@@ -1,0 +1,14 @@
+meta {
+  name: List ContentLiveSlot
+  type: http
+  seq: 51
+}
+
+get {
+  url: {{baseUrl}}/content-live-slots
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

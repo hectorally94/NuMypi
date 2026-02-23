@@ -1,0 +1,14 @@
+meta {
+  name: ContentSettings by Entity
+  type: http
+  seq: 37
+}
+
+get {
+  url: {{baseUrl}}/content-settings/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

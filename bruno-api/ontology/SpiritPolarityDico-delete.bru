@@ -1,0 +1,14 @@
+meta {
+  name: Delete SpiritPolarityDico
+  type: http
+  seq: 45
+}
+
+delete {
+  url: {{baseUrl}}/spirit-polarity-dicos/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

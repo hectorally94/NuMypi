@@ -1,0 +1,14 @@
+meta {
+  name: AcademicYear by Entity
+  type: http
+  seq: 37
+}
+
+get {
+  url: {{baseUrl}}/academic-years/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

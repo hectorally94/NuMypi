@@ -1,0 +1,14 @@
+meta {
+  name: List TransformationLevel
+  type: http
+  seq: 11
+}
+
+get {
+  url: {{baseUrl}}/transformation-levels
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

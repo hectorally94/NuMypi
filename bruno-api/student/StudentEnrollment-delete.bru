@@ -1,0 +1,14 @@
+meta {
+  name: Delete StudentEnrollment
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/student-enrollments/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

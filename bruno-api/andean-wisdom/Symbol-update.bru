@@ -1,0 +1,23 @@
+meta {
+  name: Update Symbol
+  type: http
+  seq: 9
+}
+
+put {
+  url: {{baseUrl}}/symbols/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated Symbol",
+    "description": "Updated description"
+  }
+}

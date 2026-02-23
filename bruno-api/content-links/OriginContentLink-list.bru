@@ -1,0 +1,14 @@
+meta {
+  name: List OriginContentLink
+  type: http
+  seq: 26
+}
+
+get {
+  url: {{baseUrl}}/origin-content-links
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

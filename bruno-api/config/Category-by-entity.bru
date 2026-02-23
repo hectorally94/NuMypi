@@ -1,0 +1,14 @@
+meta {
+  name: Category by Entity
+  type: http
+  seq: 17
+}
+
+get {
+  url: {{baseUrl}}/categories/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

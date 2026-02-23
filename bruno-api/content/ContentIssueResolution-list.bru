@@ -1,0 +1,14 @@
+meta {
+  name: List ContentIssueResolution
+  type: http
+  seq: 56
+}
+
+get {
+  url: {{baseUrl}}/content-issue-resolutions
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

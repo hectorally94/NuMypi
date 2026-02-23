@@ -1,0 +1,14 @@
+meta {
+  name: Delete ContentComplementType
+  type: http
+  seq: 45
+}
+
+delete {
+  url: {{baseUrl}}/content-complement-types/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

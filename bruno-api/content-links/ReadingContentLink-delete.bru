@@ -1,0 +1,14 @@
+meta {
+  name: Delete ReadingContentLink
+  type: http
+  seq: 50
+}
+
+delete {
+  url: {{baseUrl}}/reading-content-links/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,14 @@
+meta {
+  name: ContentLexiconEntry by Entity
+  type: http
+  seq: 67
+}
+
+get {
+  url: {{baseUrl}}/content-lexicon-entries/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,14 @@
+meta {
+  name: List DailyApplication
+  type: http
+  seq: 41
+}
+
+get {
+  url: {{baseUrl}}/daily-applications
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

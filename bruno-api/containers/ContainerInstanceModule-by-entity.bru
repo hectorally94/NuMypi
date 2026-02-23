@@ -1,0 +1,14 @@
+meta {
+  name: ContainerInstanceModule by Entity
+  type: http
+  seq: 17
+}
+
+get {
+  url: {{baseUrl}}/container-instance-modules/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

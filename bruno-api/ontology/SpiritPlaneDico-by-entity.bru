@@ -1,0 +1,14 @@
+meta {
+  name: SpiritPlaneDico by Entity
+  type: http
+  seq: 37
+}
+
+get {
+  url: {{baseUrl}}/spirit-plane-dicos/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

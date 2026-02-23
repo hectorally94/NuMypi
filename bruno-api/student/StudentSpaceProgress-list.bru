@@ -1,0 +1,14 @@
+meta {
+  name: List StudentSpaceProgress
+  type: http
+  seq: 21
+}
+
+get {
+  url: {{baseUrl}}/student-space-progress
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

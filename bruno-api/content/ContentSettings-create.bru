@@ -1,0 +1,25 @@
+meta {
+  name: Create ContentSettings
+  type: http
+  seq: 38
+}
+
+post {
+  url: {{baseUrl}}/content-settings
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "code": "TEST_001",
+    "name": "Test ContentSettings",
+    "description": "Test description",
+    "active": true
+  }
+}

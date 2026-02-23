@@ -1,0 +1,14 @@
+meta {
+  name: Delete EntityOrganisation
+  type: http
+  seq: 25
+}
+
+delete {
+  url: {{baseUrl}}/entity-organisations/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,23 @@
+meta {
+  name: Update AcademicLevel
+  type: http
+  seq: 44
+}
+
+put {
+  url: {{baseUrl}}/academic-levels/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated AcademicLevel",
+    "description": "Updated description"
+  }
+}

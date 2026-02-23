@@ -1,0 +1,23 @@
+meta {
+  name: Update ContentPracticeGuide
+  type: http
+  seq: 64
+}
+
+put {
+  url: {{baseUrl}}/content-practice-guides/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated ContentPracticeGuide",
+    "description": "Updated description"
+  }
+}

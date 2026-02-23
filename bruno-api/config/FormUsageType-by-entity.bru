@@ -1,0 +1,14 @@
+meta {
+  name: FormUsageType by Entity
+  type: http
+  seq: 57
+}
+
+get {
+  url: {{baseUrl}}/form-usage-types/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

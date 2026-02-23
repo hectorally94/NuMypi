@@ -1,0 +1,23 @@
+meta {
+  name: Update InstrumentContentLink
+  type: http
+  seq: 24
+}
+
+put {
+  url: {{baseUrl}}/instrument-content-links/:id
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "entityId": "{{entityId}}",
+    "name": "Updated InstrumentContentLink",
+    "description": "Updated description"
+  }
+}

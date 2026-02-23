@@ -1,0 +1,14 @@
+meta {
+  name: EducationStage by Entity
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/education-stages/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

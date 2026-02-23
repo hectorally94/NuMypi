@@ -1,0 +1,14 @@
+meta {
+  name: Delete AcademicLevel
+  type: http
+  seq: 45
+}
+
+delete {
+  url: {{baseUrl}}/academic-levels/:id
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

@@ -1,0 +1,14 @@
+meta {
+  name: Solution by Entity
+  type: http
+  seq: 52
+}
+
+get {
+  url: {{baseUrl}}/solutions/entity/{{entityId}}
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
